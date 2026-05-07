@@ -1,0 +1,11 @@
+title: Pdf Atelier — Privacy Policy
+description: Privacy policy for Pdf Atelier, a Microsoft Store PDF viewer / editor.
+theme: jekyll-theme-minimal
+lang: en
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+include:
+  - README.md
